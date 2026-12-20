@@ -1,0 +1,4 @@
+file_path,file_size_bytes,record_count,sha256
+data/nvd_2022_2025.csv.gz,1994659,148056,1ee29d12d825e9c020de15c9b157b876e30367cebb6f06e9d56ccd73b4b531ea
+data/cisa_kev_catalog.csv.gz,184985,1861,7766770c27545ced57046715220ad6551d4551a0157b23cd0c3ad4ae11ed5021
+data/cvss_v31_severity_thresholds.csv,108,5,f89eee5f93904c795f9ff37fbd56209fc93d54f13395fa9b7b2b7d686529fba1
